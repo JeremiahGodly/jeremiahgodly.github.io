@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "org.marthoma.centreyouth",
+    "sha256_cert_fingerprints": ["51:B6:71:C9:84:6F:1C:50:4C:F4:17:21:C4:40:55:4C:7F:E3:A1:C1:B1:4B:63:10:6F:AB:D1:10:4E:99:C2:EF"]
+  }
+}]
